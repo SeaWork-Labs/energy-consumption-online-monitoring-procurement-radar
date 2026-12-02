@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "能耗在线监测招投标商机雷达"
+display_name_en: "Energy Consumption Online Monitoring Procurement Radar"
+short_description: "查询能耗在线监测、能源管理、分类分项计量及数据采集平台商机"
+description: "查询能耗在线监测招采线索，按能源数据采集、分类分项计量或监测平台实质交付证据区分直接命中、待核验候选与仪表单品、纯节能改造、环境碳监测、配电施工及泛物联网噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $energy-consumption-online-monitoring-procurement-radar 查询能耗在线监测商机，并保留能源介质、计量采集、平台模块、接口、实施和验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天能耗在线监测项目，先看第1页。"
+  - "查江苏重点用能单位、公共机构和建筑能耗监测平台建设商机。"
+  - "分析近6个月能源管理系统中标线索，说明样本和金额口径。"
+examples_en:
+  - "Find nationwide online energy-consumption monitoring opportunities from the past 30 days, starting with page one."
+  - "Find energy-monitoring platform opportunities for key energy users, public institutions and buildings in Jiangsu."
+  - "Analyze six months of energy-management system awards and state the sample and amount basis."
+interface:
+  display_name: "能耗在线监测招投标商机雷达"
+  short_description: "查询能耗在线监测、能源管理、分类分项计量及数据采集平台商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $energy-consumption-online-monitoring-procurement-radar 查询能耗在线监测商机。"
